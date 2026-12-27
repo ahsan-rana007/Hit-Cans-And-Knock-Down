@@ -1,5 +1,7 @@
 # Hit Cans And Knock Down
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Hit-Cans-And-Knock-Down/)**
+
 A physics-based knock-down game built in Unity. Aim the cannon, fire a limited number of balls, and knock down all the cans and obstacles in each level before you run out.
 
 ## Gameplay / Features
